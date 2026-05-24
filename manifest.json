@@ -1,0 +1,9 @@
+
+{
+"name":"JegueFlow",
+"short_name":"JegueFlow",
+"display":"standalone",
+"start_url":"./index.html",
+"background_color":"#12161c",
+"theme_color":"#12161c"
+}
